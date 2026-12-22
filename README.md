@@ -11,7 +11,7 @@
 
 ## The data
 
-The public **Instacart Online Grocery Basket Analysis** dataset on Kaggle (Yasser H, 2021): about 3.4 million orders from more than 200,000 customers, in five files (`orders.csv`, `order_products__prior.csv`, `products.csv`, `aisles.csv`, `departments.csv`). Merged, it comes to 32.4 million item rows.
+The public [Instacart Online Grocery Basket Analysis](https://www.kaggle.com/datasets/yasserh/instacart-online-grocery-basket-analysis-dataset) dataset on Kaggle (Yasser H, 2021): about 3.4 million orders from more than 200,000 customers, in five files (`orders.csv`, `order_products__prior.csv`, `products.csv`, `aisles.csv`, `departments.csv`). Merged, it comes to 32.4 million item rows.
 
 The data files are not included in this repository. Download them from Kaggle.
 
